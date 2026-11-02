@@ -5,12 +5,19 @@
 
   <url>
     <loc>https://www.coolstock.store/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.coolstock.store/" />
+  </url>
+
+  <url>
+    <loc>https://www.coolstock.store/cold-storage/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.coolstock.store/cold-storage/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.coolstock.store/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.coolstock.store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.coolstock.store/cold-storage/" />
     <image:image>
       <image:loc>https://www.coolstock.store/assets/dashboard.png</image:loc>
       <image:title>لوحة تحكم نظام إدارة المخازن المبردة</image:title>
@@ -30,13 +37,35 @@
   </url>
 
   <url>
+    <loc>https://www.coolstock.store/it-helpdesk/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.coolstock.store/assets/itd/dashboard.png</image:loc>
+      <image:title>لوحة تحكم ITDS لنظام الدعم الفني وإدارة نظم المعلومات</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.coolstock.store/security/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.coolstock.store/assets/security/dashboard.png</image:loc>
+      <image:title>الشاشة الرئيسية لنظام إدارة الأمن والبوابات</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.coolstock.store/en/</loc>
     <lastmod>2026-09-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.coolstock.store/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.coolstock.store/cold-storage/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.coolstock.store/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.coolstock.store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.coolstock.store/cold-storage/" />
   </url>
 
 </urlset>

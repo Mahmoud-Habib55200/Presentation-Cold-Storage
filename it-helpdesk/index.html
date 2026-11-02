@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>ITDS | نظام الدعم الفني وإدارة نظم المعلومات (Help Desk)</title>
+<meta name="description" content="ITDS نظام Help Desk عربي لإدارة قسم IT: تذاكر دعم فني بـ SLA، مساعد ذكي بالعامية، جرد الأجهزة والعُهد بضغطة، طلبات شراء وموردين، قاعدة معرفة، سياسات استخدام بإقرار الموظف، وتقارير PDF وExcel." />
+<meta name="keywords" content="نظام دعم فني, برنامج Help Desk عربي, نظام تذاكر IT, إدارة نظم المعلومات, جرد أجهزة الكمبيوتر, إدارة العهد, نظام SLA, قاعدة معرفة IT" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://www.coolstock.store/it-helpdesk/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CoolStock" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:url" content="https://www.coolstock.store/it-helpdesk/" />
+<meta property="og:title" content="ITDS — نظام الدعم الفني وإدارة نظم المعلومات" />
+<meta property="og:description" content="تذاكر بـ SLA، جرد الأجهزة والعُهد، المشتريات والموردين، قاعدة معرفة، ومساعد ذكي — قسم IT كله في منصة واحدة." />
+<meta property="og:image" content="https://www.coolstock.store/assets/itd/dashboard.png" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="theme-color" content="#0F1230" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="../assets/itd/dashboard.webp" fetchpriority="high" />
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/product.css" />
+<style>
+  /* هوية ITDS: بنفسجي (نفس ألوان النظام) */
+  :root{
+    --ink:#0F1230; --ink-2:#22264F; --ink-3:#4D5175; --muted:#7A7E9C;
+    --primary:#3F37C9; --primary-2:#2E27A3; --primary-soft:#EEEDFE;
+    --accent:#6C63FF; --accent-hover:#8A83FF; --accent-rgb:108,99,255; --on-accent:#FFFFFF; --accent-text:#bdb8ff;
+    --hero-mid:#221d66; --deep-2:#16183f; --deep-card:#1b1e4c;
+    --nav-fg:#c8cbe6; --lead-fg:#c5c8e6; --soft-fg:#a3a7cc;
+    --shadow-lg:0 30px 70px -25px rgba(15,18,48,.45);
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.coolstock.store/it-helpdesk/#software",
+      "name": "ITDS",
+      "alternateName": "نظام الدعم الفني وإدارة نظم المعلومات",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "IT Help Desk",
+      "operatingSystem": "Web",
+      "inLanguage": "ar",
+      "url": "https://www.coolstock.store/it-helpdesk/",
+      "screenshot": "https://www.coolstock.store/assets/itd/dashboard.png",
+      "publisher": { "@id": "https://www.coolstock.store/#organization" },
+      "featureList": [
+        "تذاكر دعم فني بأولويات ومواعيد SLA",
+        "مساعد ذكي بيرد على الموظفين بالعامية",
+        "جرد الأجهزة والعُهد وجمع مواصفات الجهاز بضغطة",
+        "طلبات الشراء والموردين",
+        "قاعدة معرفة وقوالب ردود جاهزة",
+        "سياسات استخدام بإقرار إلكتروني من الموظف",
+        "تقارير SLA والأداء مع تصدير PDF وExcel"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EGP", "description": "عرض تجريبي مباشر مجاني." }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.coolstock.store/it-helpdesk/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        { "@type": "Question", "name": "إيه الفرق بين ITDS وأي نظام تذاكر عادي؟", "acceptedAnswer": { "@type": "Answer", "text": "ITDS مش بس تذاكر: بيجمع في مكان واحد الدعم الفني، جرد الأجهزة والعُهد، طلبات الشراء والموردين، قاعدة المعرفة، وسياسات الاستخدام. فالتذكرة بتترِبط بالجهاز، والجهاز بطلب الشراء، والحل بيتحوّل لمقالة في قاعدة المعرفة." } },
+        { "@type": "Question", "name": "إزاي النظام بيجرد أجهزة الشركة؟", "acceptedAnswer": { "@type": "Answer", "text": "الموظف بيضغط زرار واحد من صفحة عهدته فينزل ملف صغير، بتشغيله بيجمع مواصفات الجهاز (المعالج، الرام، الهارد، الشبكة، السيريال) ويبعتها للنظام بتوكن مؤقت آمن، وبيتسجل الجهاز في المخزن تلقائيًا." } },
+        { "@type": "Question", "name": "يعني إيه SLA وإزاي بيتحسب؟", "acceptedAnswer": { "@type": "Answer", "text": "SLA هو الوقت المتفق عليه لحل التذكرة حسب أولويتها — مثلًا 4 ساعات للحرجة و72 ساعة للمنخفضة. النظام بيحدد الميعاد تلقائيًا، وبيعرض شريط الوقت المتبقي، وبيحسب نسبة الالتزام في التقارير." } },
+        { "@type": "Question", "name": "المساعد الذكي بيعمل إيه؟", "acceptedAnswer": { "@type": "Answer", "text": "بيرد على أسئلة الموظفين الشائعة بالعامية المصرية من بنك أسئلة وإجابات القسم، فمشاكل زي نسيان الباسورد أو إعداد الطابعة بتتحل من غير تذكرة، ولو المشكلة محتاجة فني بيوجّه الموظف يفتح تذكرة." } },
+        { "@type": "Question", "name": "الموظف محتاج تدريب عشان يستخدم النظام؟", "acceptedAnswer": { "@type": "Answer", "text": "لأ. بوابة الموظف بسيطة جدًا: يفتح تذكرة، يتابعها ويتكلم مع الفني، يشوف عهدته، ويقرأ السياسات. وبتوصله إشعارات على المتصفح بأي تحديث على طلبه." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="ITDS">
+      <span class="brand-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">ITDS</span>
+        <span class="brand-sub">الدعم الفني ونظم المعلومات</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#helpdesk">التذاكر</a>
+      <a href="#assets">الأجهزة والعُهد</a>
+      <a href="#purchases">المشتريات</a>
+      <a href="#knowledge">قاعدة المعرفة</a>
+      <a href="#employee">بوابة الموظف</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </div>
+    <div class="nav-actions">
+    <a class="nav-home" href="../#systems" title="كل الأنظمة"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>كل الأنظمة</span></a>
+    <a href="#contact" class="nav-cta">احجز عرض تجريبي <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="reveal in">
+      <span class="eyebrow dark">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        منصة متكاملة لقسم تكنولوجيا المعلومات
+      </span>
+      <h1>قسم IT كله في منصة واحدة — <span>من التذكرة لحد الجهاز والفاتورة</span></h1>
+      <p class="lead">
+        تذاكر دعم فني بمواعيد SLA واضحة، مساعد ذكي بيرد على الموظفين بالعامية، جرد للأجهزة والعُهد بضغطة زرار،
+        طلبات شراء وموردين، وقاعدة معرفة — مع تقارير بتقولك أداء الفريق بالأرقام.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">
+          احجز عرض تجريبي مباشر
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </a>
+        <a href="#helpdesk" class="btn btn-ghost">شوف النظام من جوّه</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> تذاكر بـ SLA</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> مساعد ذكي بالعامية</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M2 20h20"/></svg> جرد أجهزة بضغطة</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg> تقارير أداء</span>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-1 in">
+      <div class="frame-shell">
+        <div class="frame">
+          <div class="frame-bar">
+            <div class="frame-dots"><span></span><span></span><span></span></div>
+            <div class="frame-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg> itds.company/admin/dashboard</div>
+          </div>
+          <img src="../assets/itd/dashboard.webp" alt="لوحة تحكم ITDS — تذاكر اليوم ونسبة الالتزام بالـ SLA وتقييم الموظفين" width="1680" height="1050" loading="eager" fetchpriority="high" decoding="async" />
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="container strip-row">
+    <span class="chip">🎫 تذاكر بأولويات و SLA</span>
+    <span class="chip">🤖 مساعد ذكي بالعامية</span>
+    <span class="chip">💻 جرد الأجهزة والعُهد</span>
+    <span class="chip">🛒 مشتريات وموردين</span>
+    <span class="chip">📚 قاعدة معرفة</span>
+    <span class="chip">📜 سياسات بإقرار إلكتروني</span>
+    <span class="chip">📊 تصدير PDF / Excel</span>
+  </div>
+</div>
+
+<!-- ============ HELPDESK ============ -->
+<section class="section" id="helpdesk">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">الدعم الفني</span>
+      <h2>كل طلب دعم ليه رقم، ومسؤول، وميعاد لازم يتحل قبله</h2>
+      <p>بدل المكالمات والرسايل المتفرقة على الواتساب، كل مشكلة بتبقى تذكرة ليها رقم تتبع،
+        والنظام بيحسب ميعاد الحل حسب أولويتها ويوضح لفريقك إيه اللي لازم يتشاف الأول.</p>
+    </div>
+
+    <div class="feature-row">
+      <div class="copy reveal">
+        <span class="eyebrow">إدارة التذاكر</span>
+        <h3>الأولويات واضحة... والتذكرة اللي قربت تتأخر باينة من بعيد</h3>
+        <p>جدول واحد بكل التذاكر بحالتها وأولويتها ونوعها والفني المسؤول، مع شريط SLA بيوضح الوقت المتبقي
+          ويتلوّن لما الميعاد يقرب أو يعدّي.</p>
+        <ul class="check-list">
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>4 أولويات بمواعيد SLA تلقائية: <b>حرجة، عالية، متوسطة، منخفضة</b></span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>فلترة بالحالة والأولوية والنوع والقسم، وبحث برقم التتبع</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>إجراءات جماعية على أكتر من تذكرة، وتصدير PDF وExcel</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>تنبيه فوري على الداشبورد لأي تذكرة حرجة مفتوحة</span></li>
+        </ul>
+      </div>
+      <div class="media reveal reveal-delay-1">
+        <div class="frame-shell">
+          <div class="frame">
+            <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/tickets</div></div>
+            <img src="../assets/itd/tickets.webp" alt="إدارة تذاكر الدعم الفني بالأولوية والحالة وشريط الـ SLA" width="1680" height="1050" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow reveal reveal-delay-1" style="margin:90px 0 26px;">
+      <div class="flow-step"><div class="n">01</div><h4>الموظف يفتح تذكرة</h4><p>عنوان ووصف ونوع المشكلة والجهاز والأولوية، مع مرفقات أو سكرين شوت</p></div>
+      <div class="flow-step"><div class="n">02</div><h4>رقم تتبع وميعاد SLA</h4><p>النظام بيدي رقم للتذكرة ويحسب ميعاد الحل حسب الأولوية</p></div>
+      <div class="flow-step"><div class="n">03</div><h4>التعيين والمتابعة</h4><p>تعيين الفني المسؤول، ملاحظات داخلية، وشات مباشر مع الموظف</p></div>
+      <div class="flow-step"><div class="n">04</div><h4>الحل والتقييم</h4><p>إغلاق التذكرة والموظف بيقيّم الخدمة من 5 نجوم</p></div>
+    </div>
+
+    <div class="feature-row rev" style="margin-top:90px;">
+      <div class="copy reveal">
+        <span class="eyebrow">تفاصيل التذكرة</span>
+        <h3>كل اللي الفني محتاجه عن التذكرة... من غير ما يسيب الجدول</h3>
+        <p>بضغطة على أي تذكرة بتفتح لوحة جانبية فيها تفاصيلها وبيانات الموظف والقسم، وتقدر تغيّر الحالة
+          والأولوية وتعيّن الفني وتكتب ملاحظة داخلية لفريق IT بس.</p>
+        <ul class="check-list">
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>ملاحظات داخلية مش بتظهر للموظف</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>دمج التذاكر المكررة لنفس المشكلة في تذكرة واحدة</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>قوالب ردود جاهزة للمواقف المتكررة توفّر وقت الفريق</span></li>
+        </ul>
+      </div>
+      <div class="media reveal reveal-delay-1">
+        <div class="frame-shell">
+          <div class="frame">
+            <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/tickets</div></div>
+            <img src="../assets/itd/ticket-panel.webp" alt="لوحة تفاصيل التذكرة لتعيين الفني وتغيير الأولوية وكتابة ملاحظة داخلية" width="1680" height="1050" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ASSETS ============ -->
+<section class="section alt" id="assets">
+  <div class="container">
+    <div class="feature-row">
+      <div class="copy reveal">
+        <span class="eyebrow">المخزن والعُهد</span>
+        <h3>كل جهاز في الشركة: فين، مع مين، وضمانه لحد إمتى</h3>
+        <p>جرد كامل لأجهزة الشركة — لابتوب، ديسكتوب، طابعات، موبايلات، وأجهزة شبكة — بالسيريال وعنوان الـ IP
+          والحالة والموظف المستلم وتواريخ الضمان والصيانة.</p>
+        <ul class="check-list">
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span><b>جرد بضغطة زرار</b>: ملف صغير على جهاز الموظف بيجمع مواصفاته ويسجّله في المخزن تلقائيًا</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>حالة كل جهاز: متاح، مسلّم لموظف، في الصيانة، أو مُكهّن</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>متابعة انتهاء الضمان ومواعيد الصيانة الجاية</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>ربط الجهاز بطلب الشراء اللي اتجاب بيه</span></li>
+        </ul>
+      </div>
+      <div class="media reveal reveal-delay-1">
+        <div class="frame-shell">
+          <div class="frame">
+            <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/inventory</div></div>
+            <img src="../assets/itd/inventory.webp" alt="مخزن أجهزة الشركة والعُهد بالسيريال وعنوان IP والموظف المستلم" width="1680" height="1050" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PURCHASES ============ -->
+<section class="section" id="purchases">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">المشتريات والموردين</span>
+      <h2>طلبات شراء IT من الطلب للاستلام... بموافقات واضحة</h2>
+      <p>كل طلب شراء ليه رقم وتبرير وبنود بأسعارها، وبيمشي في مراحل: قيد الانتظار، موافق عليه، تم الطلب، تم الاستلام —
+        وكل ده مربوط بالمورد والفاتورة.</p>
+    </div>
+
+    <div class="feature-row">
+      <div class="copy reveal">
+        <span class="eyebrow">طلبات الشراء</span>
+        <h3>تعرف اتصرف إيه على IT... وفين كل طلب واقف</h3>
+        <ul class="check-list">
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>بنود الطلب بالكمية وسعر الوحدة والإجمالي تلقائيًا</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>تصنيف (أجهزة، برامج، مستلزمات، خدمات، صيانة) وأولوية لكل طلب</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>موافقة أو رفض بسبب، وتسجيل رقم الفاتورة وتاريخ الاستلام</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>تقارير مصروفات IT حسب الفترة والتصنيف</span></li>
+        </ul>
+      </div>
+      <div class="media reveal reveal-delay-1">
+        <div class="frame-shell">
+          <div class="frame">
+            <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/purchases</div></div>
+            <img src="../assets/itd/purchases.webp" alt="طلبات شراء قسم IT بحالتها وقيمتها والمورد" width="1680" height="1050" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split-two reveal reveal-delay-1" style="margin-top:90px;">
+      <div class="split-card">
+        <div class="frame">
+          <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/purchases</div></div>
+          <img src="../assets/itd/suppliers.webp" alt="دليل موردين قسم IT بالتصنيف والتقييم وبيانات التواصل" width="1680" height="1050" loading="lazy" decoding="async" />
+        </div>
+        <h4>دليل الموردين</h4>
+        <p>بيانات كل مورد وتصنيفه وتقييمه ومسؤول التواصل، عشان قرار الشراء الجاي يبقى مبني على تجربة فعلية.</p>
+      </div>
+      <div class="split-card">
+        <div class="frame">
+          <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/users</div></div>
+          <img src="../assets/itd/users.webp" alt="إدارة مستخدمي النظام وأقسامهم وأدوارهم" width="1680" height="1050" loading="lazy" decoding="async" />
+        </div>
+        <h4>الموظفين والصلاحيات</h4>
+        <p>حساب لكل موظف بقسمه ومسماه الوظيفي، وأدوار (موظف، فني IT، مدير النظام)، مع تقرير لكل موظف بتذاكره وأجهزته.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KNOWLEDGE + REPORTS ============ -->
+<section class="section alt" id="knowledge">
+  <div class="container">
+    <div class="feature-row rev">
+      <div class="copy reveal">
+        <span class="eyebrow">قاعدة المعرفة</span>
+        <h3>المشكلة اللي اتحلت مرة... متتحلش من الصفر تاني</h3>
+        <p>مقالات بخطوات الحل للمشاكل المتكررة، متصنفة وبعلامات بحث، والموظف يقدر يقيّم إذا كانت مفيدة.
+          وفوقيها <b>مساعد ذكي</b> بيرد على أسئلة الموظفين الشائعة بالعامية قبل ما يفتحوا تذكرة.</p>
+        <ul class="check-list">
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>تصنيفات: أدلة الاستخدام، الأسئلة الشائعة، إجراءات الدعم، قوالب الردود</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>عدد المشاهدات وتقييم "مفيد / مش مفيد" لكل مقالة</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>مساعد ذكي بيقلل التذاكر البسيطة اللي بتستهلك وقت الفريق</span></li>
+        </ul>
+      </div>
+      <div class="media reveal reveal-delay-1">
+        <div class="frame-shell">
+          <div class="frame">
+            <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/knowledge-base</div></div>
+            <img src="../assets/itd/kb.webp" alt="قاعدة معرفة قسم IT بمقالات الحلول والتصنيفات" width="1680" height="1050" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="copy reveal">
+        <span class="eyebrow">التقارير والتحليلات</span>
+        <h3>أداء فريق IT بالأرقام... مش بالانطباعات</h3>
+        <p>نسبة الالتزام بالـ SLA، متوسط وقت الحل، رضا الموظفين، والتذاكر حسب القسم والنوع وعبر الزمن —
+          لأي فترة تختارها.</p>
+        <ul class="check-list">
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>أكتر الأقسام طلبًا للدعم وأكتر أنواع المشاكل تكرارًا</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>متوسط وقت الحل لكل نوع مشكلة</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></span> <span>فلترة (اليوم / الأسبوع / الشهر / السنة) وتصدير PDF وExcel</span></li>
+        </ul>
+      </div>
+      <div class="media reveal reveal-delay-1">
+        <div class="frame-shell">
+          <div class="frame">
+            <div class="frame-bar"><div class="frame-dots"><span></span><span></span><span></span></div><div class="frame-url">/admin/reports</div></div>
+            <img src="../assets/itd/reports.webp" alt="تقارير أداء الدعم الفني: الالتزام بالـ SLA ومتوسط وقت الحل والتذاكر حسب القسم" width="1680" height="1050" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EMPLOYEE PORTAL ============ -->
+<section class="section" id="employee">
+  <div class="container">
+    <div class="dark-wrap reveal">
+      <div class="section-head center">
+        <span class="eyebrow dark">بوابة الموظف</span>
+        <h2>تجربة بسيطة للموظف... من غير تدريب</h2>
+        <p>كل موظف عنده بوابته: يفتح تذكرة في دقيقة، يتابعها ويتكلم مع الفني، يشوف عهدته، ويقرأ سياسات الاستخدام —
+          وبتوصله إشعارات على المتصفح بأي تحديث.</p>
+      </div>
+      <div class="dark-grid">
+        <div class="dark-card">
+          <div class="dark-frame"><img src="../assets/itd/e-new.webp" alt="فتح تذكرة دعم فني جديدة من بوابة الموظف بالأولوية والمرفقات" width="1680" height="1050" loading="lazy" decoding="async" /></div>
+          <span class="num">01</span>
+          <h3>فتح تذكرة</h3>
+          <p>نوع المشكلة والجهاز والأولوية، وسحب وإفلات للمرفقات أو سكرين شوت مباشر.</p>
+        </div>
+        <div class="dark-card">
+          <div class="dark-frame"><img src="../assets/itd/e-ticket.webp" alt="متابعة التذكرة والمحادثة مع فني الدعم والخط الزمني للأحداث" width="1680" height="1050" loading="lazy" decoding="async" /></div>
+          <span class="num">02</span>
+          <h3>متابعة ومحادثة</h3>
+          <p>شات مباشر مع الفني جوه التذكرة، وخط زمني بكل اللي حصل عليها لحد الحل.</p>
+        </div>
+        <div class="dark-card">
+          <div class="dark-frame"><img src="../assets/itd/e-assets.webp" alt="صفحة عهدتي توضح الأجهزة المسلّمة للموظف وضمانها" width="1680" height="1050" loading="lazy" decoding="async" /></div>
+          <span class="num">03</span>
+          <h3>عهدتي</h3>
+          <p>الأجهزة المسلّمة للموظف بمواصفاتها وضمانها، وفتح تذكرة لأي جهاز منها مباشرة.</p>
+        </div>
+        <div class="dark-card">
+          <div class="dark-frame"><img src="../assets/itd/e-policies.webp" alt="سياسات الاستخدام والإشعارات المثبتة مع إقرار الموظف بالقراءة" width="1680" height="1050" loading="lazy" decoding="async" /></div>
+          <span class="num">04</span>
+          <h3>سياسات بإقرار</h3>
+          <p>سياسات وإشعارات القسم، والموظف بيقرّ إلكترونيًا إنه قرأها — والإدارة شايفة مين أقرّ ومين لأ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="section alt" id="why">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">ليه ITDS؟</span>
+      <h2>منصة واحدة بدل 5 أدوات مش بتكلم بعض</h2>
+    </div>
+    <div class="adv-grid reveal reveal-delay-1">
+      <div class="adv-card">
+        <div class="adv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M10 13a5 5 0 007.5.5l3-3a5 5 0 00-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 00-7.5-.5l-3 3a5 5 0 007 7l1.7-1.7"/></svg></div>
+        <h3>كل حاجة مربوطة ببعض</h3>
+        <p>التذكرة مربوطة بالجهاز، والجهاز بطلب الشراء، والحل بيتحوّل لمقالة في قاعدة المعرفة.</p>
+      </div>
+      <div class="adv-card">
+        <div class="adv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 5h18M3 12h18M3 19h18"/></svg></div>
+        <h3>عربي بالكامل</h3>
+        <p>واجهة RTL مبنية بالعربي من الأساس، ومساعد ذكي بيتكلم بالعامية اللي الموظفين بيستخدموها.</p>
+      </div>
+      <div class="adv-card">
+        <div class="adv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 01-3.4 0"/></svg></div>
+        <h3>إشعارات لحظية</h3>
+        <p>إشعارات على المتصفح للموظف والفني مع أي تحديث أو تعيين أو تذكرة حرجة.</p>
+      </div>
+      <div class="adv-card">
+        <div class="adv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+        <h3>صلاحيات وأمان</h3>
+        <p>أدوار واضحة للموظف وفني IT ومدير النظام، وتسجيل دخول آمن بجلسات مشفّرة.</p>
+      </div>
+      <div class="adv-card">
+        <div class="adv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <h3>شات داخلي</h3>
+        <p>محادثة مباشرة بين الموظفين وفريق الدعم مع مرفقات، بدل الواتساب والمكالمات.</p>
+      </div>
+      <div class="adv-card">
+        <div class="adv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div>
+        <h3>تنفيذ وتدريب</h3>
+        <p>بنجهّز النظام على أقسام شركتك ونرفع الأجهزة الحالية وندرّب فريق IT.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">أسئلة شائعة</span>
+      <h2>أسئلة بنسمعها عن ITDS</h2>
+    </div>
+    <div class="faq reveal reveal-delay-1">
+      <details>
+        <summary>إيه الفرق بين ITDS وأي نظام تذاكر عادي؟</summary>
+        <div class="faq-a">ITDS مش بس تذاكر: بيجمع في مكان واحد الدعم الفني، <b>جرد الأجهزة والعُهد، طلبات الشراء والموردين، قاعدة المعرفة، وسياسات الاستخدام</b>. فالتذكرة بتترِبط بالجهاز، والجهاز بطلب الشراء، والحل بيتحوّل لمقالة في قاعدة المعرفة.</div>
+      </details>
+      <details>
+        <summary>إزاي النظام بيجرد أجهزة الشركة؟</summary>
+        <div class="faq-a">الموظف بيضغط زرار واحد من صفحة عهدته فينزل ملف صغير، بتشغيله <b>بيجمع مواصفات الجهاز</b> (المعالج، الرام، الهارد، الشبكة، السيريال) ويبعتها للنظام بتوكن مؤقت آمن، وبيتسجل الجهاز في المخزن تلقائيًا.</div>
+      </details>
+      <details>
+        <summary>يعني إيه SLA وإزاي بيتحسب؟</summary>
+        <div class="faq-a">SLA هو الوقت المتفق عليه لحل التذكرة حسب أولويتها — مثلًا 4 ساعات للحرجة و72 ساعة للمنخفضة. النظام <b>بيحدد الميعاد تلقائيًا</b>، وبيعرض شريط الوقت المتبقي، وبيحسب نسبة الالتزام في التقارير.</div>
+      </details>
+      <details>
+        <summary>المساعد الذكي بيعمل إيه؟</summary>
+        <div class="faq-a">بيرد على أسئلة الموظفين الشائعة <b>بالعامية المصرية</b> من بنك أسئلة وإجابات القسم، فمشاكل زي نسيان الباسورد أو إعداد الطابعة بتتحل من غير تذكرة، ولو المشكلة محتاجة فني بيوجّه الموظف يفتح تذكرة.</div>
+      </details>
+      <details>
+        <summary>الموظف محتاج تدريب عشان يستخدم النظام؟</summary>
+        <div class="faq-a">لأ. بوابة الموظف بسيطة جدًا: يفتح تذكرة، يتابعها ويتكلم مع الفني، يشوف عهدته، ويقرأ السياسات. وبتوصله <b>إشعارات على المتصفح</b> بأي تحديث على طلبه.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OTHER SYSTEMS ============ -->
+<section class="section alt" id="systems">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">أنظمة تانية من نفس الفريق</span>
+      <h2>محتاج تنظّم أقسام تانية في شركتك؟</h2>
+    </div>
+    <div class="sys-grid reveal reveal-delay-1">
+      <a class="sys-card" href="../cold-storage/" style="--sys-color:#0E5A6E; --sys-tint:#E1F1F5;">
+        <div class="sys-shot"><img src="../assets/dashboard.webp" alt="لوحة تحكم CoolStock لإدارة المخازن المبردة" width="1680" height="1050" loading="lazy" decoding="async" /></div>
+        <div class="sys-body">
+          <span class="sys-tag">نظام المخازن المبردة</span>
+          <h3>نظام إدارة المخازن المبردة والثلاجات</h3>
+          <p>تتبع حراري لكل عنبر، باركود لكل باليتة، صرف FEFO يمنع الهالك، وتطبيق تابلت للسواقين.</p>
+          <span class="sys-link">اكتشف نظام التلاجات ←</span>
+        </div>
+      </a>
+      <a class="sys-card" href="../security/" style="--sys-color:#17714B; --sys-tint:#E2F2E9;">
+        <div class="sys-shot"><img src="../assets/security/dashboard.webp" alt="الشاشة الرئيسية لنظام إدارة الأمن" width="1680" height="1050" loading="lazy" decoding="async" /></div>
+        <div class="sys-body">
+          <span class="sys-tag">نظام إدارة الأمن</span>
+          <h3>بوابات، زوار، مفاتيح، ورديات، وتصاريح</h3>
+          <p>بديل دفاتر الأمن الورقية: كل عملية باسم صاحبها، وتصاريح بسلسلة اعتماد، وطباعة بنفس شكل الورقة.</p>
+          <span class="sys-link">اكتشف نظام الأمن ←</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="cta reveal">
+      <h2>جاهزين تنظّموا شغل قسم IT؟</h2>
+      <p>احجز عرض تجريبي مباشر نوريك فيه رحلة التذكرة من الموظف للحل، وجرد الأجهزة، والتقارير — على بيانات شبيهة بشركتك.</p>
+      <div class="cta-actions">
+        <a href="mailto:sales@coolstock.store?subject=طلب%20عرض%20تجريبي%20-%20ITDS" class="btn btn-primary">احجز عرض تجريبي الآن</a>
+        <a href="#helpdesk" class="btn btn-ghost">راجع المميزات تاني</a>
+      </div>
+      <div class="cta-contact">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+          <a href="mailto:sales@coolstock.store">sales@coolstock.store</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>ITDS — نظام الدعم الفني وإدارة نظم المعلومات</h4>
+        <p>نظام Help Desk عربي متكامل لأقسام تكنولوجيا المعلومات: تذاكر دعم فني بـ SLA، مساعد ذكي بالعامية،
+          جرد الأجهزة والعُهد، طلبات الشراء والموردين، قاعدة معرفة، سياسات استخدام بإقرار إلكتروني، وتقارير أداء.</p>
+      </div>
+      <div>
+        <h4>أقسام الصفحة</h4>
+        <ul>
+          <li><a href="#helpdesk">تذاكر الدعم الفني</a></li>
+          <li><a href="#assets">الأجهزة والعُهد</a></li>
+          <li><a href="#purchases">المشتريات والموردين</a></li>
+          <li><a href="#knowledge">قاعدة المعرفة والتقارير</a></li>
+          <li><a href="#employee">بوابة الموظف</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>أنظمتنا</h4>
+        <ul>
+          <li><a href="../">CoolStock — الرئيسية</a></li>
+          <li><a href="../cold-storage/">نظام المخازن المبردة</a></li>
+          <li><a href="./">ITDS — الدعم الفني ونظم المعلومات</a></li>
+          <li><a href="../security/">نظام إدارة الأمن</a></li>
+          <li><a href="#contact">احجز عرض تجريبي</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span><b>CoolStock</b> · جميع الحقوق محفوظة &copy; <span id="yr">2026</span></span>
+      <span>الصور من نسخة تجريبية ببيانات وهمية</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-close" id="lightboxClose">✕</div>
+  <img id="lightboxImg" src="" alt="معاينة" />
+</div>
+<script src="../assets/product.js"></script>
+</body>
+</html>
