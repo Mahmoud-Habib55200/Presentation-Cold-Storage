@@ -68,4 +68,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.coolstock.store/cold-storage/" />
   </url>
 
+  <url>
+    <loc>https://www.coolstock.store/terms/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://www.coolstock.store/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>
