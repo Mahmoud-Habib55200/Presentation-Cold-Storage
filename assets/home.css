@@ -81,6 +81,7 @@ p{margin:0}
 
 /* ---------- layout ---------- */
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:24px}
+.hero-grid>*,.sys>*,.trust>*,.ct-grid>*,.gal figure,.gal>figure,.hero-fig{min-width:0}
 .sec{padding:120px 0;position:relative}
 .sec-tight{padding:88px 0}
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:52px}
