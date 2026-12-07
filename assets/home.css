@@ -201,7 +201,7 @@ p{margin:0}
 .shot-frame .bar .url{
   margin-inline-start:auto;font-family:var(--mono);font-size:10.5px;color:var(--mut-2);letter-spacing:.06em;direction:ltr;
 }
-.shot-frame img{width:100%;aspect-ratio:1680/1050;object-fit:cover;object-position:top center}
+.shot-frame img{width:100%;height:auto;aspect-ratio:1680/1050;object-fit:cover;object-position:top center}
 .hero-fig{position:relative}
 .hero-cap{
   display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px;
