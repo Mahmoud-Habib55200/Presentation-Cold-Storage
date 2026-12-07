@@ -159,7 +159,7 @@ p{margin:0}
 .nv-links a:hover{color:var(--ink)}
 .nv-links a:hover::after{transform:scaleX(1)}
 .nv-end{display:flex;align-items:center;gap:16px;flex:none}
-.nv-tel{font-family:var(--mono);font-size:12.5px;color:var(--ink);direction:ltr;letter-spacing:.02em;transition:color .25s}
+.nv-tel{font-family:var(--mono);font-size:12.5px;color:var(--ink);direction:ltr;unicode-bidi:isolate;letter-spacing:.02em;transition:color .25s}
 .nv-tel:hover{color:var(--acc)}
 .burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:transparent;align-items:center;justify-content:center;cursor:pointer}
 .burger i{display:block;width:16px;height:1.5px;background:var(--ink);position:relative}
@@ -382,7 +382,7 @@ p{margin:0}
 .ct-row .ic{width:36px;height:36px;border-radius:10px;background:var(--ice);color:var(--acc);display:grid;place-items:center;flex:none}
 .ct-row .ic svg{width:17px;height:17px}
 .ct-row b{display:block;font-size:13px;font-weight:600;color:var(--mut)}
-.ct-row .v{font-family:var(--mono);font-size:15px;color:var(--ink);direction:ltr;letter-spacing:.02em}
+.ct-row .v{font-family:var(--mono);font-size:15px;color:var(--ink);direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
 .ct-row .ar{color:var(--acc);transition:transform .3s var(--ease)}
 .ct-row:hover .ar{transform:translateX(-4px)}
 .ct-card{
