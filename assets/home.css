@@ -209,7 +209,7 @@ p{margin:0}
   display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px;
   font-size:12.5px;color:var(--mut);
 }
-.hero-cap .mono{font-size:10.5px;color:var(--mut-2)}
+.hero-cap .mono{font-size:10.5px;color:var(--mut-2);white-space:nowrap}
 .hero-cap .nm{font-family:var(--disp);font-weight:700;font-size:13px;color:var(--ink)}
 .hero-cap .sub{color:var(--mut-2);margin-inline-start:8px}
 .hero-badge{
@@ -461,6 +461,11 @@ p{margin:0}
   .hero-badge b{font-size:11.5px}
   .sys-tabs button{font-size:11.5px;padding:11px 12px}
   .step h4{font-size:16px}
+  .nv-end .btn{display:none}
+  .nv-in{padding:0 18px}
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:10px}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .hero-tel{flex-wrap:wrap;gap:8px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
